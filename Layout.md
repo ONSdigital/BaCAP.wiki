@@ -18,10 +18,10 @@ The general structure is as follows:
  8.0K   │ │   ┌── centroid_utils.js             │      ░░░█ │   0%
  8.0K   │ │   ├── drawing_utils.js              │      ░░░█ │   0%
   20K   │ │   ├── +page.svelte                  │      ░░░█ │   1%
-  48K   │ │ ┌─┴ [draw](https://github.com/ONSvisual/BaCAP/wiki/draw)                            │      ░░░█ │   2%
+  48K   │ │ ┌─┴ draw                            │      ░░░█ │   2%
   12K   │ │ │ ┌── +page.svelte                  │      ░░░█ │   1%
   72K   │ │ │ ├── newtables.json                │      ░░░█ │   3%
- 100K   │ │ ├─┴ [build](https://github.com/ONSvisual/BaCAP/wiki/build)                           │      ░░░█ │   4%
+ 100K   │ │ ├─┴ build                           │      ░░░█ │   4%
  168K   │ ├─┴ (main)                            │      ░░░█ │   7%
  528K   │ │ ┌── ons.css                         │      ░███ │  23%
  548K   │ ├─┴ (embed)                           │      ░███ │  24%
@@ -47,10 +47,15 @@ The general structure is as follows:
  108K   │ ├─┴ layout                            │     ░░░░█ │   5%
  200K   │ ├── nomis_tables@1.json               │     ░░░░█ │   9%
  276K   │ ├── mapshaper.js                      │     ░░░██ │  12%
- 972K   ├─┴ [lib](https://github.com/ONSvisual/BaCAP/wiki/lib)                                │     █████ │  43%
+ 972K   ├─┴ lib                                 │     █████ │  43%
  2.2M ┌─┴ .                                     │██████████ │ 100%
 ```
-
+### Category list 
+Relevant route documentation is directed under:
+* [build](https://github.com/ONSvisual/BaCAP/wiki/build)  - where tables are selected
+* [draw](https://github.com/ONSvisual/BaCAP/wiki/draw)  - where we draw our geographies
+* [embed](https://github.com/ONSvisual/BaCAP/wiki/embed)  - the embeddable location
+* [lib](https://github.com/ONSvisual/BaCAP/wiki/lib)  - global libraries for the app
 
 ## The Static folder
 These are files which are needed globally for the site to run. 
