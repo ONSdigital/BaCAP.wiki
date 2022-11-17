@@ -29,6 +29,36 @@ Miscellaneous functions:
 * geomean 
 * extent
 
+## +page.svelete
+The main page file
+
+### init
+The main function called after all svelte components have been mounted
+
+Contains:
+* updates the access date
+* initialises a map
+* recolour function
+* hash function
+* loading previous layers
+
+### load_geo
+Uploader details
+
+### savedata
+download function for geography
+
+
+
+## AreaMap.svelte
+
+### init
+Creates the map object and populates it 
+
+### SetLayers
+sets the layers from props
+
+
 ## drawing_utils.json
 Drawing functions:
 
@@ -69,32 +99,5 @@ Drawing tools
 convert query to a json blob
 
  
-## +page.svelete
-The main page file
 
-### init
-The main function called after all svelte components have been mounted
-
-Contains:
-* updates the access date
-* initialises a map
-* recolour function
-* hash function
-* loading previous layers
-
-### load_geo
-Uploader details
-
-### savedata
-download function for geography
-
-
-
-## AreaMap.svelte
-
-### init
-Creates the map object and populates it 
-
-### SetLayers
-sets the layers from props
 
